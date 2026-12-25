@@ -1,0 +1,244 @@
+{
+  "parameters": {
+    "spot": 100.0,
+    "strike": 105.0,
+    "rate": 0.05,
+    "vol": 0.2,
+    "maturity": 1.0,
+    "price_qubits": 3
+  },
+  "benchmark": {
+    "black_scholes": 8.021352235143176,
+    "discretised": 7.986426157622824,
+    "amplitude": 0.12245790086822349,
+    "payoff_scale": 68.56151316757504
+  },
+  "discretisation": [
+    {
+      "qubits": 2,
+      "price": 7.9864261576228195
+    },
+    {
+      "qubits": 3,
+      "price": 7.986426157622824
+    },
+    {
+      "qubits": 4,
+      "price": 7.9864261576228195
+    },
+    {
+      "qubits": 5,
+      "price": 7.9866973065653495
+    },
+    {
+      "qubits": 6,
+      "price": 8.021352075155999
+    },
+    {
+      "qubits": 7,
+      "price": 8.021352075156
+    }
+  ],
+  "single_mlae_run": {
+    "powers": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "shots": 200,
+    "hits": [
+      19,
+      153,
+      193,
+      1,
+      6,
+      105
+    ],
+    "calls": 13600,
+    "price": 7.9531282532080825
+  },
+  "canonical": [
+    {
+      "evaluation_qubits": 3,
+      "price": 9.550915243286948,
+      "top_probability": 0.9684999999999999
+    },
+    {
+      "evaluation_qubits": 4,
+      "price": 9.550915243286948,
+      "top_probability": 0.897
+    },
+    {
+      "evaluation_qubits": 5,
+      "price": 9.550915243286948,
+      "top_probability": 0.654
+    },
+    {
+      "evaluation_qubits": 6,
+      "price": 7.401871336694947,
+      "top_probability": 0.767
+    }
+  ],
+  "convergence": [
+    {
+      "max_power": 0,
+      "calls": 100,
+      "rmse_quantum": 2.3341065493223936,
+      "rmse_monte_carlo": 1.1953442661474227
+    },
+    {
+      "max_power": 1,
+      "calls": 400,
+      "rmse_quantum": 1.4047537345877896,
+      "rmse_monte_carlo": 0.5775723846859414
+    },
+    {
+      "max_power": 2,
+      "calls": 900,
+      "rmse_quantum": 0.3903144154930689,
+      "rmse_monte_carlo": 0.43253048983750736
+    },
+    {
+      "max_power": 4,
+      "calls": 1800,
+      "rmse_quantum": 0.3444495798218822,
+      "rmse_monte_carlo": 0.3078789279284638
+    },
+    {
+      "max_power": 8,
+      "calls": 3500,
+      "rmse_quantum": 0.13478486143426457,
+      "rmse_monte_carlo": 0.21505323458763678
+    },
+    {
+      "max_power": 16,
+      "calls": 6800,
+      "rmse_quantum": 0.05929144880898008,
+      "rmse_monte_carlo": 0.16002105293902333
+    },
+    {
+      "max_power": 32,
+      "calls": 13300,
+      "rmse_quantum": 0.032240485008866,
+      "rmse_monte_carlo": 0.11489043831462749
+    },
+    {
+      "max_power": 64,
+      "calls": 26200,
+      "rmse_quantum": 0.015041542058655362,
+      "rmse_monte_carlo": 0.07635217402888941
+    }
+  ],
+  "convergence_slopes": {
+    "quantum": -1.0284228816913565,
+    "monte_carlo": -0.5070194378168543
+  },
+  "noise": [
+    {
+      "cx_error": 0.0,
+      "rmse_plain": 0.03921787409009648,
+      "rmse_noise_aware": 0.04032927648652889,
+      "median_fitted_decay": 0.0
+    },
+    {
+      "cx_error": 0.0003,
+      "rmse_plain": 0.03941090982998493,
+      "rmse_noise_aware": 0.050959108491514936,
+      "median_fitted_decay": 0.004928888400843604
+    },
+    {
+      "cx_error": 0.001,
+      "rmse_plain": 1.7000409652760604,
+      "rmse_noise_aware": 0.07622488151489698,
+      "median_fitted_decay": 0.01807168494761547
+    },
+    {
+      "cx_error": 0.003,
+      "rmse_plain": 2.080821539764418,
+      "rmse_noise_aware": 0.23623201143660538,
+      "median_fitted_decay": 0.05735270442218037
+    },
+    {
+      "cx_error": 0.01,
+      "rmse_plain": 19.092086669584642,
+      "rmse_noise_aware": 0.8791012050388898,
+      "median_fitted_decay": 0.21028270898443566
+    }
+  ],
+  "noise_circuits": {
+    "powers": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "cx_counts": [
+      14,
+      56,
+      98,
+      182,
+      350,
+      686
+    ]
+  },
+  "exposure": [
+    {
+      "t": 0.25,
+      "epe_quantum": 4.024663923660516,
+      "epe_discretised": 4.0328809798186445,
+      "epe_exact": 4.037921028277702
+    },
+    {
+      "t": 0.5,
+      "epe_quantum": 5.726174090194185,
+      "epe_discretised": 5.765496414590824,
+      "epe_exact": 5.779904120914856
+    },
+    {
+      "t": 0.75,
+      "epe_quantum": 7.156723602199751,
+      "epe_discretised": 7.13821463944234,
+      "epe_exact": 7.16496609311079
+    },
+    {
+      "t": 1.0,
+      "epe_quantum": 8.335370862185814,
+      "epe_discretised": 8.332344164049097,
+      "epe_exact": 8.373970832101621
+    },
+    {
+      "t": 1.25,
+      "epe_quantum": 9.39003642610288,
+      "epe_discretised": 9.41740823317728,
+      "epe_exact": 9.476204985137763
+    },
+    {
+      "t": 1.5,
+      "epe_quantum": 10.509711136170896,
+      "epe_discretised": 10.428747942948748,
+      "epe_exact": 10.506864371322573
+    },
+    {
+      "t": 1.75,
+      "epe_quantum": 11.3641055141252,
+      "epe_discretised": 11.387192861644644,
+      "epe_exact": 11.486683047864032
+    },
+    {
+      "t": 2.0,
+      "epe_quantum": 12.362495784028322,
+      "epe_discretised": 12.306221248778417,
+      "epe_exact": 12.42907441453923
+    }
+  ],
+  "cva": {
+    "quantum": 0.18921288038063186,
+    "discretised": 0.18906054438005312,
+    "exact": 0.19026981779740618
+  }
+}
