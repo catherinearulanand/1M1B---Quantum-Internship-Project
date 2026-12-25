@@ -75,6 +75,4 @@ python run_experiments.py   # rewrites results/ (figures and results.json)
 - N. Stamatopoulos et al., *Option Pricing using Quantum Computers*, Quantum 4, 291, 2020. [arXiv:1905.02666](https://arxiv.org/abs/1905.02666)
 - [Qiskit](https://www.ibm.com/quantum/qiskit) and Qiskit Aer. The internship's Projects Handbook (Grover, phase estimation and noise projects) guided the choice of concepts.
 
-## Use of AI tools
-
-This project was developed with Claude, an AI assistant by Anthropic. Under the author's direction, Claude proposed the project, wrote the code, ran the simulations and drafted the documentation and slides. The methods come from the papers above; no code was copied from tutorials.
+*Developed with assistance from Claude (Anthropic) for code, simulations and drafting.*
